@@ -962,7 +962,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8326",
     "first_seen": 1794564096,
-    "last_seen": 1795912347,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7180",
       "8325",
@@ -1144,7 +1144,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7174",
     "first_seen": 1795610628,
-    "last_seen": 1795610628,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7171",
       "7172",
@@ -1294,7 +1294,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8374",
     "first_seen": 1794564096,
-    "last_seen": 1795892021,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7327",
       "7330",
@@ -1304,6 +1304,7 @@
       "7334",
       "7335",
       "7336",
+      "7337",
       "7344",
       "7400",
       "7403",
@@ -2008,7 +2009,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8320",
     "first_seen": 1794564096,
-    "last_seen": 1795912347,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7178",
       "8315",
@@ -2156,7 +2157,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7177",
     "first_seen": 1795610628,
-    "last_seen": 1795892021,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7177",
       "8319",
@@ -2502,7 +2503,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8334",
     "first_seen": 1794564096,
-    "last_seen": 1795892021,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7128",
       "7131",
@@ -2603,7 +2604,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9994",
     "first_seen": 1795499901,
-    "last_seen": 1795912347,
+    "last_seen": 1795941678,
     "service_area_ids": [
       "7182",
       "8316",
