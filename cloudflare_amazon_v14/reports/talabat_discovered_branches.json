@@ -564,7 +564,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7963",
     "first_seen": 1794553563,
-    "last_seen": 1795805704,
+    "last_seen": 1796073615,
     "service_area_ids": [
       "7963",
       "7964",
@@ -1890,6 +1890,20 @@
     ]
   },
   {
+    "area": "El Rehab City 2",
+    "branch_id": "780022",
+    "branch_name": "tKiosk by tMart, Rehab 2,Creek town compound",
+    "source": "https://www.talabat.com/egypt/grocery/780022/tkiosk-by-tmart-rehab-2creek-town-compound?aid=9772",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "9772",
+    "first_seen": 1796073615,
+    "last_seen": 1796073615,
+    "service_area_ids": [
+      "9772"
+    ]
+  },
+  {
     "area": "Zahraa El Maadi El Shatr El Sabea",
     "branch_id": "781111",
     "branch_name": "tKiosk by tMart, Zahraa El Maadi - El Shatr El Sades",
@@ -1898,7 +1912,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7942",
     "first_seen": 1794553563,
-    "last_seen": 1795468557,
+    "last_seen": 1796073615,
     "service_area_ids": [
       "7942",
       "7943",
@@ -2006,7 +2020,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9288",
     "first_seen": 1794574989,
-    "last_seen": 1794583169,
+    "last_seen": 1796073615,
     "service_area_ids": [
       "9288",
       "9659",
@@ -2466,7 +2480,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8182",
     "first_seen": 1794560525,
-    "last_seen": 1795996991,
+    "last_seen": 1796073615,
     "service_area_ids": [
       "7587",
       "8065",
@@ -2614,7 +2628,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9693",
     "first_seen": 1794582175,
-    "last_seen": 1795705498,
+    "last_seen": 1796073615,
     "service_area_ids": [
       "7818",
       "7820",
