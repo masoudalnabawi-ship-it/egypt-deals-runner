@@ -91,13 +91,16 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8042",
     "first_seen": 1794556920,
-    "last_seen": 1795805704,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "7572",
+      "8040",
+      "8041",
       "8042",
       "8044",
       "8045",
       "8047",
+      "8048",
       "8049",
       "8050",
       "8198"
@@ -228,7 +231,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8057",
     "first_seen": 1794556920,
-    "last_seen": 1795996991,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8056",
       "8057",
@@ -472,7 +475,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8000",
     "first_seen": 1794553563,
-    "last_seen": 1795468557,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8000",
       "8056",
@@ -596,7 +599,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8039",
     "first_seen": 1794556920,
-    "last_seen": 1795302507,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "7572",
       "8039",
@@ -683,7 +686,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8016",
     "first_seen": 1794556920,
-    "last_seen": 1795805704,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8016",
       "8199",
@@ -840,13 +843,15 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8018",
     "first_seen": 1794556920,
-    "last_seen": 1795468557,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8018",
+      "8021",
       "8025",
       "8026",
       "8027",
       "8029",
+      "8030",
       "8034",
       "8035",
       "10712"
@@ -1773,8 +1778,17 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10092",
     "first_seen": 1795669133,
-    "last_seen": 1795669133,
+    "last_seen": 1796297205,
     "service_area_ids": [
+      "8053",
+      "8054",
+      "8058",
+      "8059",
+      "8060",
+      "8061",
+      "8062",
+      "8064",
+      "8067",
       "10092"
     ]
   },
@@ -1881,7 +1895,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7981",
     "first_seen": 1794553563,
-    "last_seen": 1796201735,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "7657",
       "7981",
@@ -1913,7 +1927,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7942",
     "first_seen": 1794553563,
-    "last_seen": 1796073615,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "7942",
       "7943",
@@ -2091,7 +2105,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8020",
     "first_seen": 1794556920,
-    "last_seen": 1795996991,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8019",
       "8020",
@@ -2365,13 +2379,14 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8055",
     "first_seen": 1794556920,
-    "last_seen": 1795468557,
+    "last_seen": 1796297205,
     "service_area_ids": [
       "8055",
       "8065",
       "8066",
       "8068",
       "8073",
+      "8074",
       "8075",
       "8076"
     ]
@@ -2817,8 +2832,12 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8036",
     "first_seen": 1794556920,
-    "last_seen": 1795468557,
+    "last_seen": 1796297205,
     "service_area_ids": [
+      "8026",
+      "8027",
+      "8034",
+      "8035",
       "8036"
     ]
   },
@@ -2909,6 +2928,20 @@
       "8310",
       "10181",
       "10182"
+    ]
+  },
+  {
+    "area": "El Obour Industrial Area A",
+    "branch_id": "1298841",
+    "branch_name": "tKiosk by tMart, El Obour - Golf Area",
+    "source": "https://www.talabat.com/egypt/grocery/1298841/tkiosk-by-tmart-el-obour-golf-area?aid=8036",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "8036",
+    "first_seen": 1796297205,
+    "last_seen": 1796297205,
+    "service_area_ids": [
+      "8036"
     ]
   },
   {
