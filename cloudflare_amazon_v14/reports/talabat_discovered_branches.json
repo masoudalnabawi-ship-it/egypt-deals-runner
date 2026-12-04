@@ -137,7 +137,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7684",
     "first_seen": 1794794268,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7682",
       "7684",
@@ -181,7 +181,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7763",
     "first_seen": 1795541689,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7758",
       "7762",
@@ -496,7 +496,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10710",
     "first_seen": 1794599081,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7745",
       "7752",
@@ -766,7 +766,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8132",
     "first_seen": 1794560525,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7574",
       "7781",
@@ -827,7 +827,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10066",
     "first_seen": 1794589324,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7779",
       "7780",
@@ -956,7 +956,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8112",
     "first_seen": 1794560525,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7800",
       "7810",
@@ -1011,7 +1011,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7634",
     "first_seen": 1794794268,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7633",
       "7634",
@@ -1232,7 +1232,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8348",
     "first_seen": 1794564096,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7659",
       "7661",
@@ -1284,7 +1284,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7574",
     "first_seen": 1794953792,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7574",
       "7782",
@@ -1475,7 +1475,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10541",
     "first_seen": 1794592895,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7682",
       "7684",
@@ -1541,7 +1541,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8347",
     "first_seen": 1794564096,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7588",
       "7753",
@@ -1551,9 +1551,11 @@
       "7759",
       "7760",
       "7761",
+      "7763",
       "7764",
       "7765",
       "7766",
+      "7767",
       "7768",
       "7769",
       "7770",
@@ -1675,7 +1677,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7575",
     "first_seen": 1794622868,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7575",
       "7698",
@@ -1693,7 +1695,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7710",
     "first_seen": 1795039263,
-    "last_seen": 1795705498,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7710",
       "7827",
@@ -1815,7 +1817,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9999",
     "first_seen": 1794585707,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7658",
       "7663",
@@ -1947,7 +1949,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8353",
     "first_seen": 1794564096,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7658",
       "7663",
@@ -1979,7 +1981,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8111",
     "first_seen": 1794560525,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7799",
       "7800",
@@ -2172,7 +2174,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7676",
     "first_seen": 1795039263,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7676",
       "7679",
@@ -2232,7 +2234,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10089",
     "first_seen": 1794589324,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7677",
       "7678",
@@ -2478,7 +2480,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7677",
     "first_seen": 1794794268,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7677",
       "7678",
@@ -2547,7 +2549,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7655",
     "first_seen": 1794794268,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7655",
       "7656",
@@ -2646,7 +2648,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9693",
     "first_seen": 1794582175,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7817",
       "7818",
@@ -2688,7 +2690,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9655",
     "first_seen": 1794578541,
-    "last_seen": 1796122115,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7783",
       "9655"
@@ -2807,7 +2809,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9983",
     "first_seen": 1794585707,
-    "last_seen": 1796201735,
+    "last_seen": 1796370671,
     "service_area_ids": [
       "7662",
       "7665",
