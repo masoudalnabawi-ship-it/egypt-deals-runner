@@ -1619,7 +1619,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9289",
     "first_seen": 1794574989,
-    "last_seen": 1795669133,
+    "last_seen": 1796403397,
     "service_area_ids": [
       "9289",
       "9291",
@@ -2690,9 +2690,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9655",
     "first_seen": 1794578541,
-    "last_seen": 1796370671,
+    "last_seen": 1796403397,
     "service_area_ids": [
       "7783",
+      "9574",
       "9655"
     ]
   },
@@ -2904,6 +2905,20 @@
       "7490",
       "7491",
       "7492"
+    ]
+  },
+  {
+    "area": "New Miami",
+    "branch_id": "1298087",
+    "branch_name": "tKiosk by tMart, El Seyouf",
+    "source": "https://www.talabat.com/egypt/grocery/1298087/tkiosk-by-tmart-el-seyouf?aid=9585",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "9585",
+    "first_seen": 1796403397,
+    "last_seen": 1796403397,
+    "service_area_ids": [
+      "9585"
     ]
   },
   {
