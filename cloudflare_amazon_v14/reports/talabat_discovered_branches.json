@@ -191,6 +191,24 @@
     ]
   },
   {
+    "area": "Tagammoa 5 El Narges 1",
+    "branch_id": "620007",
+    "branch_name": "talabat mart, Tagammoa 5 - Banks Center",
+    "source": "https://www.talabat.com/egypt/grocery/620007/tagammoa-5-el-narges-1?aid=7853",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7853",
+    "first_seen": 1796456108,
+    "last_seen": 1796456108,
+    "service_area_ids": [
+      "7853",
+      "7855",
+      "7856",
+      "7857",
+      "7859"
+    ]
+  },
+  {
     "area": "Heliopolis El Sabaa Omarat 3",
     "branch_id": "620008",
     "branch_name": "talabat mart, Ard El Golf",
@@ -437,6 +455,20 @@
     ]
   },
   {
+    "area": "Tagammoa 5 Banafseg 5 6 7 8",
+    "branch_id": "686917",
+    "branch_name": "talabat mart, Tagammoa 1",
+    "source": "https://www.talabat.com/egypt/grocery/686917/tagammoa-5-banafseg-5678?aid=7847",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7847",
+    "first_seen": 1796456108,
+    "last_seen": 1796456108,
+    "service_area_ids": [
+      "7847"
+    ]
+  },
+  {
     "area": "Zahraa El Maadi El Mearag El Soufly",
     "branch_id": "701884",
     "branch_name": "tKiosk by tMart, Zahraa El Maadi - El Me`arag El Ouloy",
@@ -445,8 +477,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7939",
     "first_seen": 1794553563,
-    "last_seen": 1795254100,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7891",
+      "7893",
       "7939",
       "10096",
       "10105"
@@ -464,6 +498,21 @@
     "last_seen": 1795144095,
     "service_area_ids": [
       "8347"
+    ]
+  },
+  {
+    "area": "Tagammoa 5 Banks Center",
+    "branch_id": "717275",
+    "branch_name": "tKiosk by tMart, Tagammoa 5 - Banks Center",
+    "source": "https://www.talabat.com/egypt/grocery/717275/tkiosk-by-tmart-tagammoa-5-banks-center?aid=7848",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7848",
+    "first_seen": 1796456108,
+    "last_seen": 1796456108,
+    "service_area_ids": [
+      "7848",
+      "7869"
     ]
   },
   {
@@ -625,8 +674,15 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8177",
     "first_seen": 1794560525,
-    "last_seen": 1795805704,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7880",
+      "7881",
+      "7884",
+      "7885",
+      "7886",
+      "7887",
+      "7888",
       "8177"
     ]
   },
@@ -766,10 +822,13 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8132",
     "first_seen": 1794560525,
-    "last_seen": 1796370671,
+    "last_seen": 1796456108,
     "service_area_ids": [
       "7574",
       "7781",
+      "7850",
+      "7872",
+      "7873",
       "8132",
       "8133",
       "8134",
@@ -1284,10 +1343,14 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7574",
     "first_seen": 1794953792,
-    "last_seen": 1796370671,
+    "last_seen": 1796456108,
     "service_area_ids": [
       "7574",
       "7782",
+      "7860",
+      "7870",
+      "7871",
+      "7874",
       "10097"
     ]
   },
@@ -1803,8 +1866,12 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8380",
     "first_seen": 1795144095,
-    "last_seen": 1795974273,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7865",
+      "7867",
+      "7868",
+      "7875",
       "8380"
     ]
   },
@@ -1883,8 +1950,15 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8380",
     "first_seen": 1794564096,
-    "last_seen": 1795392935,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7846",
+      "7851",
+      "7861",
+      "7862",
+      "7863",
+      "7864",
+      "7866",
       "8380"
     ]
   },
@@ -1929,8 +2003,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7942",
     "first_seen": 1794553563,
-    "last_seen": 1796297205,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7890",
+      "7892",
       "7942",
       "7943",
       "7944",
@@ -2197,8 +2273,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9287",
     "first_seen": 1794574989,
-    "last_seen": 1795805704,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7854",
+      "7858",
       "8192",
       "9287"
     ]
@@ -2603,8 +2681,9 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10028",
     "first_seen": 1794585707,
-    "last_seen": 1795912347,
+    "last_seen": 1796456108,
     "service_area_ids": [
+      "7898",
       "10028"
     ]
   },
@@ -2690,9 +2769,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9655",
     "first_seen": 1794578541,
-    "last_seen": 1796403397,
+    "last_seen": 1796456108,
     "service_area_ids": [
       "7783",
+      "7852",
       "9574",
       "9655"
     ]
@@ -2771,9 +2851,16 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9833",
     "first_seen": 1794582175,
-    "last_seen": 1795224451,
+    "last_seen": 1796456108,
     "service_area_ids": [
       "7595",
+      "7876",
+      "7877",
+      "7878",
+      "7879",
+      "7882",
+      "7883",
+      "7889",
       "8177",
       "8194",
       "9833",
