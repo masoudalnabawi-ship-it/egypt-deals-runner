@@ -775,7 +775,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8331",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7067",
       "7069",
@@ -786,7 +786,8 @@
       "9972",
       "9975",
       "10012",
-      "10016"
+      "10016",
+      "10019"
     ]
   },
   {
@@ -798,7 +799,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10034",
     "first_seen": 1794585707,
-    "last_seen": 1796122115,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7659",
       "7661",
@@ -943,7 +944,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10030",
     "first_seen": 1794585707,
-    "last_seen": 1795996991,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7066",
       "7072",
@@ -1015,7 +1016,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8112",
     "first_seen": 1794560525,
-    "last_seen": 1796370671,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7800",
       "7810",
@@ -1044,7 +1045,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8326",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7180",
       "8325",
@@ -1291,7 +1292,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8348",
     "first_seen": 1794564096,
-    "last_seen": 1796370671,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7659",
       "7661",
@@ -1412,7 +1413,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8330",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7074",
       "8315",
@@ -1557,7 +1558,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9962",
     "first_seen": 1794585707,
-    "last_seen": 1796201735,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7660",
       "7665",
@@ -2025,7 +2026,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8353",
     "first_seen": 1794564096,
-    "last_seen": 1796370671,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7658",
       "7663",
@@ -2139,7 +2140,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8320",
     "first_seen": 1794564096,
-    "last_seen": 1795941678,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7178",
       "8315",
@@ -2211,7 +2212,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8409",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "8311",
       "8408",
@@ -2681,7 +2682,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10028",
     "first_seen": 1794585707,
-    "last_seen": 1796456108,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7898",
       "10028"
@@ -2747,7 +2748,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9994",
     "first_seen": 1795499901,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7182",
       "8316",
@@ -2828,7 +2829,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8332",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7129",
       "7130",
@@ -2839,6 +2840,7 @@
       "9585",
       "9968",
       "9978",
+      "9982",
       "9992"
     ]
   },
@@ -2897,7 +2899,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9983",
     "first_seen": 1794585707,
-    "last_seen": 1796370671,
+    "last_seen": 1796490470,
     "service_area_ids": [
       "7662",
       "7665",
