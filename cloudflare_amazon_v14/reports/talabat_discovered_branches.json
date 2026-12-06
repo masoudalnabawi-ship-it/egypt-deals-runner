@@ -8,7 +8,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7941",
     "first_seen": 1794553563,
-    "last_seen": 1794887219,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7941"
     ]
@@ -53,7 +53,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7940",
     "first_seen": 1794553563,
-    "last_seen": 1795996991,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7939",
       "7940",
@@ -167,8 +167,9 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9374",
     "first_seen": 1795736868,
-    "last_seen": 1795736868,
+    "last_seen": 1796541726,
     "service_area_ids": [
+      "7971",
       "9374"
     ]
   },
@@ -477,7 +478,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7939",
     "first_seen": 1794553563,
-    "last_seen": 1796456108,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7891",
       "7893",
@@ -616,7 +617,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7963",
     "first_seen": 1794553563,
-    "last_seen": 1796073615,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7963",
       "7964",
@@ -1364,7 +1365,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7990",
     "first_seen": 1794553563,
-    "last_seen": 1795468557,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7990",
       "7991",
@@ -1639,7 +1640,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7947",
     "first_seen": 1794553563,
-    "last_seen": 1795736868,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7947",
       "7948",
@@ -1703,7 +1704,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7932",
     "first_seen": 1794553563,
-    "last_seen": 1794887219,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7932",
       "7933",
@@ -1828,7 +1829,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7983",
     "first_seen": 1794553563,
-    "last_seen": 1795372291,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7657",
       "7983",
@@ -1972,7 +1973,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7981",
     "first_seen": 1794553563,
-    "last_seen": 1796297205,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7657",
       "7981",
@@ -2004,7 +2005,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7942",
     "first_seen": 1794553563,
-    "last_seen": 1796456108,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7890",
       "7892",
@@ -2440,13 +2441,16 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9322",
     "first_seen": 1794574989,
-    "last_seen": 1794887219,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7947",
       "7948",
       "7949",
       "7951",
       "7952",
+      "7954",
+      "7955",
+      "7961",
       "7962",
       "9322"
     ]
@@ -2667,7 +2671,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7993",
     "first_seen": 1794553563,
-    "last_seen": 1794762156,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7993",
       "10703"
@@ -2815,7 +2819,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7987",
     "first_seen": 1794553563,
-    "last_seen": 1794553563,
+    "last_seen": 1796541726,
     "service_area_ids": [
       "7987"
     ]
@@ -2942,9 +2946,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7988",
     "first_seen": 1794553563,
-    "last_seen": 1794553563,
+    "last_seen": 1796541726,
     "service_area_ids": [
-      "7988"
+      "7988",
+      "7991"
     ]
   },
   {
@@ -3062,6 +3067,20 @@
     "last_seen": 1795669133,
     "service_area_ids": [
       "10100"
+    ]
+  },
+  {
+    "area": "6Th Of October El Fardous",
+    "branch_id": "1298869",
+    "branch_name": "tKiosk by tMart, 6th of October - Mountain View",
+    "source": "https://www.talabat.com/egypt/grocery/1298869/tkiosk-by-tmart-6th-of-october-mountain-view?aid=7990",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7990",
+    "first_seen": 1796541726,
+    "last_seen": 1796541726,
+    "service_area_ids": [
+      "7990"
     ]
   }
 ]
