@@ -336,6 +336,20 @@
     ]
   },
   {
+    "area": "Saba Basha",
+    "branch_id": "650266",
+    "branch_name": "talabat mart, Miami - Arab Academy",
+    "source": "https://www.talabat.com/egypt/grocery/650266/saba-basha?aid=7124",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7124",
+    "first_seen": 1796599092,
+    "last_seen": 1796599092,
+    "service_area_ids": [
+      "7124"
+    ]
+  },
+  {
     "area": "Moharam Bek Qesm Bab Sharq",
     "branch_id": "650267",
     "branch_name": "talabat mart, Ibrahimia",
@@ -344,7 +358,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8322",
     "first_seen": 1794564096,
-    "last_seen": 1794860601,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7073",
       "7125",
@@ -778,7 +792,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8331",
     "first_seen": 1794564096,
-    "last_seen": 1796490470,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7067",
       "7069",
@@ -948,10 +962,11 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10030",
     "first_seen": 1794585707,
-    "last_seen": 1796490470,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7066",
       "7072",
+      "7125",
       "8319",
       "8320",
       "8321",
@@ -975,7 +990,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8389",
     "first_seen": 1794564096,
-    "last_seen": 1796576539,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7008",
       "7009",
@@ -997,9 +1012,14 @@
       "7025",
       "7026",
       "7027",
+      "7079",
       "7080",
+      "7081",
+      "7082",
       "7083",
       "7084",
+      "7085",
+      "7086",
       "8389",
       "8390",
       "8391",
@@ -1176,7 +1196,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10184",
     "first_seen": 1794589324,
-    "last_seen": 1796576539,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7087",
       "7088",
@@ -1418,9 +1438,10 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8330",
     "first_seen": 1794564096,
-    "last_seen": 1796490470,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7074",
+      "7075",
       "8315",
       "8330",
       "8331",
@@ -2296,8 +2317,9 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "7177",
     "first_seen": 1795610628,
-    "last_seen": 1795974273,
+    "last_seen": 1796599092,
     "service_area_ids": [
+      "7135",
       "7177",
       "8319",
       "8320",
@@ -2653,7 +2675,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8334",
     "first_seen": 1794564096,
-    "last_seen": 1795974273,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7128",
       "7131",
@@ -2756,8 +2778,9 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "9994",
     "first_seen": 1795499901,
-    "last_seen": 1796490470,
+    "last_seen": 1796599092,
     "service_area_ids": [
+      "7078",
       "7182",
       "8316",
       "8317",
@@ -2795,7 +2818,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "10409",
     "first_seen": 1794589324,
-    "last_seen": 1796512380,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7028",
       "7029",
@@ -2837,7 +2860,7 @@
     "discovered_via": "talabat_public_grocery_directory",
     "service_area_id": "8332",
     "first_seen": 1794564096,
-    "last_seen": 1796490470,
+    "last_seen": 1796599092,
     "service_area_ids": [
       "7129",
       "7130",
@@ -3046,6 +3069,26 @@
     "last_seen": 1796403397,
     "service_area_ids": [
       "9585"
+    ]
+  },
+  {
+    "area": "Shibat El Nakkareyah",
+    "branch_id": "1298153",
+    "branch_name": "tKiosk by tMart, Hay Thany Zagazig",
+    "source": "https://www.talabat.com/egypt/grocery/1298153/tkiosk-by-tmart-hay-thany-zagazig?aid=7089",
+    "prices_verified": false,
+    "discovered_via": "talabat_public_grocery_directory",
+    "service_area_id": "7089",
+    "first_seen": 1796599092,
+    "last_seen": 1796599092,
+    "service_area_ids": [
+      "7089",
+      "7103",
+      "7105",
+      "7109",
+      "7112",
+      "7117",
+      "7118"
     ]
   },
   {
